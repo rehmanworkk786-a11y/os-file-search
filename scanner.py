@@ -1,6 +1,5 @@
 import os
-
-EXTENSIONS = (".pdf", ".docx", ".txt")
+EXTENSIONS = (".pdf", ".docx", ".txt", ".jpg", ".jpeg", ".png")
 SKIP = {"windows", "program files", "program files (x86)", "programdata",
         "$recycle.bin", "system volume information", "appdata",
         "node_modules", ".git"}
