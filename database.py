@@ -2,8 +2,9 @@
 import os
 import sqlite3
 from contextlib import closing
-
-DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "index.db")
+APP_DIR = os.path.join(os.environ.get("LOCALAPPDATA", os.path.expanduser("~")), "FileSearch")
+os.makedirs(APP_DIR, exist_ok=True)
+DB_PATH = os.path.join(APP_DIR, "index.db")
 
 
 def _connect():
